@@ -1,0 +1,14 @@
+disabled: []
+enabled:
+  - id: BeardedBear.beardedtheme
+    uuid: d1818e93-bccc-4812-8b8b-37aabc5a7a94
+  - id: kylebarron.stata-enhanced
+    uuid: null
+  - id: REditorSupport.r
+    uuid: 4dfff9f4-ff9b-47bb-b0d1-c54e18d8febb
+  - id: REditorSupport.r-syntax
+    uuid: 69e0a24d-f5ef-485f-bca2-4dbef825005d
+  - id: Yeaoh.stataRun
+    uuid: null
+  - id: zokugun.cron-tasks
+    uuid: b7bbbbd5-7a39-4312-87aa-ef6a41de67fb

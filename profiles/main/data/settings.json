@@ -1,0 +1,16 @@
+{
+    "telemetry.telemetryLevel": "off",
+    "[stata]": {},
+    "workbench.colorTheme": "Bearded Theme Black & Emerald",
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 100000,
+    "editor.wordWrap": "on",
+    "git.autofetch": true,
+    "git.autofetchPeriod": 6000,
+    "stataRun.whichApp": "stataMP",
+    "workbench.settings.applyToAllProfiles": [
+        "stataRun.whichApp"
+    ],
+    "workbench.settings.showAISearchToggle": false,
+    "chat.disableAIFeatures": true
+}
