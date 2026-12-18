@@ -1,7 +1,7 @@
 {
     "telemetry.telemetryLevel": "off",
     "[stata]": {},
-    "workbench.colorTheme": "Bearded Theme Black & Emerald",
+    "workbench.colorTheme": "Bearded Theme Vivid Black",
     "files.autoSave": "afterDelay",
     "files.autoSaveDelay": 100000,
     "editor.wordWrap": "on",
@@ -12,5 +12,8 @@
         "stataRun.whichApp"
     ],
     "workbench.settings.showAISearchToggle": false,
-    "chat.disableAIFeatures": true
+    "chat.disableAIFeatures": true,
+    "telemetry.feedback.enabled": false,
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.focusView": true
 }
